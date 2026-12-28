@@ -1,25 +1,23 @@
 ## Hi, I'm Alif
 
-Full-stack developer at [Katsudoto.id](https://katsudoto.id), based in Medan, Indonesia.
-I mostly work with Laravel, Go, and Vue.
+Full-stack developer & open-source maintainer at [Oktin Labs](https://github.com/oktin-labs), based in Medan, Indonesia.
+I build production web systems and lean developer/AI tooling with Laravel, Go, Rust, Vue, and TypeScript.
 
+- 🚀 Maintaining [Oktin](https://github.com/oktin-labs/oktin) (`v0.1.3`, **93+ stars**) — headless LLM inference engine (pure Rust runtime + native GPU kernels, `1.13 MiB` CPU-only / `1.50 MiB` CUDA, direct SafeTensors, ZDR-strict default) · [Docs](https://oktin-labs.github.io/)
+- 🛠️ Building [PILAH](https://github.com/alifakbxr/pilah) (`v1.4.1`, [`@aliip/pilah`](https://www.npmjs.com/package/@aliip/pilah)) and open-source developer tools with zero unnecessary bloat
 - 🏆 Won **Best Open-Source AI Project** at Hacktoberfest Hack Day Medan 2026 with [VeriFile AI](https://github.com/alifakbxr/VeriFile-AI)
-- Building and maintaining Katsudoto's production apps: performance optimization, WhatsApp integration, guest access, and QR check-in tools
-- Contributed a fix to [google-cloud-php](https://github.com/googleapis/google-cloud-php/pull/9436) (CPU spin in the Core Batch daemon)
-- Contributed a fix to [Photobooth](https://github.com/PhotoboothProject/photobooth/pull/1615) (screensaver folder configuration and path resolution)
-- Contributed Indonesian localization to [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats/pull/797)
-- Currently learning to build LLM apps (RAG, tool calling)
+- Contributed merged fixes to [google-cloud-php](https://github.com/googleapis/google-cloud-php/pull/9436) (SysV IPC buffer sizing in Core Batch daemon), [Photobooth](https://github.com/PhotoboothProject/photobooth/pull/1615) (configurable screensaver folder path), and [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats/pull/797) (Indonesian localization)
 
 **Projects**
-- [Oktin](https://github.com/oktin-labs/oktin): pure Rust headless LLM inference engine (1.2 MB CPU / 1.5 MB CUDA) with direct SafeTensors, quantization, Rust SDK, C-ABI & OpenAI/Anthropic gateway (Rust)
-- [VeriFile AI](https://github.com/alifakbxr/VeriFile-AI): receipt forensics that detects AI-generated and edited transfer proofs (Python, OCR, Gradio)
-- [PILAH](https://github.com/alifakbxr/pilah): native-first coding agent harness & MCP server for Google Antigravity with incremental code graph, exact direct importers & revision-bound verification (Node.js, SQLite, zero deps)
-- [Bukti Digital](https://github.com/alifakbxr/bukti-digital): privacy-first browser tool for detecting edited receipts, screen recaptures, fake QRIS, and suspicious APK/PDF files (TypeScript, React, Tesseract.js)
-- [product-ui](https://github.com/alifakbxr/product-ui): open, stack-neutral Agent Skill (backend-to-ui) to design, audit, or transform real backend code into product-grade interfaces
-- [cakwe](https://github.com/alifakbxr/cakwe): local-first remote job radar that tailors your resume for ATS (Python, LLM)
-- [RTIMS](https://github.com/alifakbxr/RTIMS): real-time inventory management system (Go, PostgreSQL)
-- [mau-nabung](https://github.com/alifakbxr/mau-nabung): personal finance app (Laravel)
+- [Oktin](https://github.com/oktin-labs/oktin): headless LLM inference engine in Rust (`1.13 MiB` CPU / `1.50 MiB` CUDA, 30 crates) with direct SafeTensors, 2–8 bit quantization, Rust SDK, C-ABI & OpenAI/Anthropic gateway ([Docs](https://oktin-labs.github.io/))
+- [PILAH](https://github.com/alifakbxr/pilah): native-first coding agent harness & MCP server (`v1.4.1`, [`@aliip/pilah`](https://www.npmjs.com/package/@aliip/pilah)) for Google Antigravity — incremental SQLite code graph, direct importers, CLI log filter & revision-bound verification (zero runtime deps)
+- [VeriFile AI](https://github.com/alifakbxr/VeriFile-AI): local receipt forensics detecting AI-generated and edited transfer proofs (Python, RapidOCR, Gradio)
+- [Bukti Digital](https://github.com/alifakbxr/bukti-digital): free, privacy-first browser app detecting edited receipts, screen recaptures, fake QRIS & suspicious APK/PDF files ([Live App](https://bukti-digital.vercel.app) · TypeScript, React, Tesseract.js)
+- [product-ui](https://github.com/alifakbxr/product-ui): open, stack-neutral Agent Skill (`backend-to-ui`) to build, audit, or redesign real backend code into product-grade interfaces
+- [cakwe](https://github.com/alifakbxr/cakwe): local-first remote job radar & Harvard ATS resume tailor (Python, FastAPI, LLM)
+- [RTIMS](https://github.com/alifakbxr/RTIMS): real-time inventory management system with WebSockets (Go, TypeScript, MySQL)
+- [mau-nabung](https://github.com/alifakbxr/mau-nabung): personal finance app (PHP, MySQL, Bootstrap)
 
-**Stack:** PHP/Laravel · Go · Rust · Vue · Next.js · TypeScript · Python · MySQL · PostgreSQL · SQLite · Redis
+**Stack:** Laravel (PHP) · Go · Rust · Python (FastAPI) · Node.js · Vue.js · React · Next.js · TypeScript · PostgreSQL · MySQL · SQLite · Redis · Docker
 
-[My Website](https://alifakbar.id) · [LinkedIn](https://www.linkedin.com/in/alifakbxr) · [Email](mailto:xaliip16@gmail.com)
+[Website](https://alifakbar.id) · [LinkedIn](https://www.linkedin.com/in/alifakbxr) · [Email](mailto:xaliip16@gmail.com)
