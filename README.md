@@ -3,9 +3,9 @@
 Full-stack developer & open-source maintainer at [Oktin Labs](https://github.com/oktin-labs), based in Medan, Indonesia.
 I build production web systems and lean developer/AI tooling with Laravel, Go, Rust, Vue, and TypeScript.
 
-- 🚀 Maintaining [Oktin](https://github.com/oktin-labs/oktin) (`v0.1.3`, **93+ stars**) — headless LLM inference engine (pure Rust runtime + native GPU kernels, `1.13 MiB` CPU-only / `1.50 MiB` CUDA, direct SafeTensors, ZDR-strict default) · [Docs](https://oktin-labs.github.io/)
-- 🛠️ Building [PILAH](https://github.com/alifakbxr/pilah) (`v1.4.1`, [`@aliip/pilah`](https://www.npmjs.com/package/@aliip/pilah)) and open-source developer tools with zero unnecessary bloat
-- 🏆 Won **Best Open-Source AI Project** at Hacktoberfest Hack Day Medan 2026 with [VeriFile AI](https://github.com/alifakbxr/VeriFile-AI)
+- Maintaining [Oktin](https://github.com/oktin-labs/oktin) (`v0.1.3`) [![GitHub stars](https://img.shields.io/github/stars/oktin-labs/oktin?style=flat-square&label=stars&color=111111)](https://github.com/oktin-labs/oktin/stargazers) — headless LLM inference engine (pure Rust runtime + native GPU kernels, `1.13 MiB` CPU-only / `1.50 MiB` CUDA, direct SafeTensors, ZDR-strict default) · [Docs](https://oktin-labs.github.io/)
+- Building [PILAH](https://github.com/alifakbxr/pilah) (`v1.4.1`, [`@aliip/pilah`](https://www.npmjs.com/package/@aliip/pilah)) and open-source developer tools with zero unnecessary bloat
+- Won **Best Open-Source AI Project** at Hacktoberfest Hack Day Medan 2026 with [VeriFile AI](https://github.com/alifakbxr/VeriFile-AI)
 - Contributed merged fixes to [google-cloud-php](https://github.com/googleapis/google-cloud-php/pull/9436) (SysV IPC buffer sizing in Core Batch daemon), [Photobooth](https://github.com/PhotoboothProject/photobooth/pull/1615) (configurable screensaver folder path), and [github-readme-streak-stats](https://github.com/DenverCoder1/github-readme-streak-stats/pull/797) (Indonesian localization)
 
 **Projects**
